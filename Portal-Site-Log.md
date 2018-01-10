@@ -1,5 +1,9 @@
 Please keep a record, including your name and dates, of anything relevant you may have done at the site (newest records on top). If you've done something on the [To Do list](https://github.com/weecology/PortalAdmin/wiki/Portal-Site-To-Do), remove it from there and put it here.
 
+- (10/21/2017) Missing phenocam images from a pinched cable, then the phenocam was removed and sent for repairs.
+
+- (10/1/2017) Missing data from the 2002 station in September, datalogger was taken down to be tested
+
 - (5/28/17) 12:15 pm Rain gauges tested (EKB)
   First round: 4.5 mm: old: 3 tips, new: 5 tips
   Second round: 9 mm, old: 3 tips immediately followed by 3 tips, new: 4 tips followed by 5 tips
