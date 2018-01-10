@@ -15,20 +15,12 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 10/16 - Weather Station (Glenda)
 * 10/23 - How do people use our data? (Morgan)
 * 10/30 - My Favorite Species (Morgan)
-* 11/6 - Plant vouchers (Ellen)
-* 11/13 - DNA Metabarcoding (Ellen - confirmed)
+* 11/6 - 
+* 11/13 - 
 * 11/20 - External Collaborators (Morgan)
-* 11/27 - Rodent community change (Erica)
+* 11/27 - 
 * 12/4 - Scientific Impact of Portal (Morgan)
 * 12/11 - What does it take to push data out the door in a month? (Renata)
 * 12/18 - PortalR (Hao)
-* 12/25 - Jim Brown
-* 1/1 - 
-* 1/8 - Portal and Data Carpentry
-* 1/15 - Forecasting
-* 1/22 - 
-* 1/29 - 
+* 1/7/2018 - Rodent community change (Erica)
 
-### Idea Pool
-
-Some results from the plot switch in 2015 -- Erica
