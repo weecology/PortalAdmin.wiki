@@ -1,16 +1,16 @@
 #### Target species:
-* Erodium cicutarium
-* Erodium texanum
-* Lupinus concinnus
+* _Erodium cicutarium_
+* _Erodium texanum_
+* _Lupinus concinnus_
 
 Potential backups (probably perennial, but if you can't find the above 3):
-* Sida spinosa
-* Hoffmanseggia densiflora
+* _Sida spinosa_
+* _Hoffmanseggia densiflora_
 
 ### Pilot Methods:
 
 1. Collect seeds from one long-term kangaroo rat removal and one long-term control
-    1. at least two of the target species (most likely E. cicutarium and E. texanum)
+    1. at least two of the target species (most likely _E. cicutarium_ and _E. texanum_)
     1. six plants from each species
         1. collect all the seeds from each plant (50 - 100 per plant is the unlikely goal)
         1. seeds must be mature
